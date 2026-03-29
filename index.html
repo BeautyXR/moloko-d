@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Moloko Hair – Manchester's premium damage-free blonde specialist. Creamy balayage, money pieces & healthy dimensional colour by Ashley Longmore. Book direct.">
+    <title>Moloko Hair • Manchester Blonde Specialist</title>
+    <!-- Tailwind CSS CDN for advanced, professional look -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&amp;family=Inter:wght@300;400;500;600&amp;display=swap');
+        
+        :root {
+            --cream: #f8f4ed;
+            --beige: #e8d9c2;
+            --gold: #d4a843;
+            --charcoal: #2c2c2c;
+        }
+        
+        body {
+            font-family: 'Inter', system-ui, sans-serif;
+        }
+        
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .hero-bg {
+            background: linear-gradient(180deg, #f8f4ed 0%, #f0e6d8 100%);
+        }
+        
+        .nav-link {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .nav-link:hover {
+            color: #d4a843;
+            transform: translateY(-1px);
+        }
+        
+        .section-header {
+            letter-spacing: 3px;
+            font-size: 0.95rem;
+        }
+        
+        .instagram-icon {
+            transition: all 0.3s ease;
+        }
+        
+        .instagram-icon:hover {
+            transform: scale(1.1);
+            color: #d4a843;
+        }
+    </style>
+</head>
+<body class="bg-[#f8f4ed] text-[#2c2c2c]">
+
+    <!-- NAVIGATION -->
+    <nav class="fixed top-0 w-full bg-[#f8f4ed]/95 backdrop-blur-md border-b border-[#d4a843]/10 z-50">
+        <div class="max-w-screen-2xl mx-auto px-8 lg:px-16 py-6 flex items-center justify-between">
+            <!-- Logo -->
+            <a href="#" class="flex items-center gap-3">
+                <span class="text-3xl font-medium tracking-tight">Moloko</span>
+                <span class="text-[#d4a843] text-3xl font-medium tracking-tight">Hair</span>
+            </a>
+
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex items-center gap-10 text-sm font-medium">
+                <a href="#about" class="nav-link">About Ashley</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#transformations" class="nav-link">Transformations</a>
+                <a href="#reviews" class="nav-link">Reviews</a>
+            </div>
+
+            <!-- Right side -->
+            <div class="flex items-center gap-6">
+                <!-- Instagram -->
+                <a href="https://www.instagram.com/molokohair122" target="_blank" 
+                   class="flex items-center gap-2 text-sm font-medium instagram-icon">
+                    <span class="text-xl">📸</span>
+                    <span class="hidden sm:inline">@molokohair122</span>
+                </a>
+                
+                <!-- Book Button -->
+                <a href="#book" 
+                   class="bg-[#d4a843] hover:bg-[#c4962e] text-white px-8 py-3.5 rounded-full font-semibold text-sm tracking-wider transition-all">
+                    BOOK DIRECT
+                </a>
+                
+                <!-- Mobile menu button -->
+                <button class="md:hidden text-3xl">☰</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero-bg min-h-screen flex items-center pt-20">
+        <div class="max-w-screen-2xl mx-auto px-8 lg:px-16 grid md:grid-cols-2 gap-16 items-center">
+            <div class="space-y-8">
+                <div class="inline-flex items-center gap-2 bg-white/70 px-6 py-3 rounded-full text-sm font-medium tracking-widest border border-[#d4a843]/30">
+                    MANCHESTER • DEANSGATE
+                </div>
+                
+                <h1 class="text-6xl lg:text-7xl font-medium leading-none tracking-tighter">
+                    Beautiful blondes.<br>
+                    <span class="text-[#d4a843]">Healthy hair.</span><br>
+                    Zero damage.
+                </h1>
+                
+                <p class="text-xl text-[#555] max-w-md">
+                    Creamy balayage, money pieces &amp; dimensional colour that grows out like a dream. 
+                    Specialising in damage-free blonde transformations by Ashley Longmore.
+                </p>
+                
+                <div class="flex items-center gap-4">
+                    <a href="#book" 
+                       class="bg-[#d4a843] hover:bg-[#c4962e] text-white px-10 py-5 rounded-2xl font-semibold text-lg inline-flex items-center gap-3 transition-all">
+                        Book Your Appointment
+                        <span class="text-2xl">→</span>
+                    </a>
+                    
+                    <a href="https://www.instagram.com/molokohair122" target="_blank"
+                       class="flex items-center gap-3 text-[#d4a843] hover:text-[#c4962e] font-medium">
+                        <span class="text-3xl">📸</span>
+                        <div>
+                            <div class="text-sm">Follow the journey</div>
+                            <div class="text-xl font-semibold">@molokohair122</div>
+                        </div>
+                    </a>
+                </div>
+                
+                <div class="flex items-center gap-8 text-sm">
+                    <div>5.0 ★★★★★</div>
+                    <div>52 Reviews</div>
+                    <div class="flex items-center gap-1">
+                        <span class="text-[#d4a843]">✓</span>
+                        Damage-free • Olaplex • K18 • Innoluxe
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hero visual -->
+            <div class="relative">
+                <div class="aspect-square rounded-3xl bg-gradient-to-br from-[#e8d9c2] via-[#f5d0d0] to-[#d4a843] flex items-center justify-center shadow-2xl">
+                    <div class="text-[180px] drop-shadow-xl">💇‍♀️</div>
+                </div>
+                <div class="absolute -bottom-6 -left-6 bg-white rounded-2xl shadow-xl p-6 max-w-[220px]">
+                    <p class="text-sm font-medium">“Ashley turned my brassy hair into the creamiest blonde I’ve ever had. My hair feels stronger than ever.”</p>
+                    <p class="text-xs mt-4 text-[#d4a843]">— Sarah, Manchester</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="max-w-screen-2xl mx-auto px-8 lg:px-16 py-24">
+        <div class="grid md:grid-cols-12 gap-16 items-center">
+            <div class="md:col-span-5">
+                <div class="text-[#d4a843] text-sm tracking-[2px] mb-3">MEET THE SPECIALIST</div>
+                <h2 class="text-5xl leading-none font-medium">Ashley Longmore</h2>
+                <p class="mt-8 text-lg text-[#555] leading-relaxed">
+                    Founder of Moloko Hair and Manchester’s go-to damage-free blonde specialist. 
+                    With years of expertise in colour correction and dimensional balayage, Ashley creates 
+                    luxurious blondes that look expensive and grow out beautifully.
+                </p>
+                <div class="mt-10 flex items-center gap-6">
+                    <div class="text-center">
+                        <div class="text-4xl font-medium text-[#d4a843]">52</div>
+                        <div class="text-xs tracking-widest">Google Reviews</div>
+                    </div>
+                    <div class="h-12 w-px bg-[#d4a843]/30"></div>
+                    <div>
+                        <p class="font-medium">Phenix Salon Suites</p>
+                        <p class="text-sm text-[#777]">Unit 6,1 • 1 Deansgate • Manchester M3 1AZ</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="md:col-span-7">
+                <p class="text-[#444] leading-relaxed text-lg">
+                    “I don’t believe in damaging your hair to make it look good. Every blonde I create is protected with premium systems so it stays strong, shiny and healthy for months.”
+                </p>
+                <p class="mt-6 text-[#d4a843] font-medium">— Ashley Longmore, Founder</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="bg-white py-24">
+        <div class="max-w-screen-2xl mx-auto px-8 lg:px-16">
+            <div class="text-center mb-16">
+                <div class="text-[#d4a843] text-sm tracking-[2px]">SIGNATURE SERVICES</div>
+                <h2 class="text-5xl font-medium mt-3">Healthy blonde, done right</h2>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-[#f8f4ed] rounded-3xl p-10 hover:shadow-xl transition-all">
+                    <h3 class="text-2xl font-medium">Full Balayage + Money Piece</h3>
+                    <p class="mt-6 text-[#555]">Hand-painted dimensional blonde with soft face-framing highlights. Damage-free and low maintenance.</p>
+                    <div class="mt-12 text-[#d4a843] font-semibold text-xl">From £165</div>
+                </div>
+                <div class="bg-[#f8f4ed] rounded-3xl p-10 hover:shadow-xl transition-all">
+                    <h3 class="text-2xl font-medium">Colour Correction</h3>
+                    <p class="mt-6 text-[#555]">Transform brassy, banded or uneven blondes into seamless creamy tones using Olaplex &amp; K18.</p>
+                    <div class="mt-12 text-[#d4a843] font-semibold text-xl">From £130</div>
+                </div>
+                <div class="bg-[#f8f4ed] rounded-3xl p-10 hover:shadow-xl transition-all">
+                    <h3 class="text-2xl font-medium">Gloss &amp; Tone Refresh</h3>
+                    <p class="mt-6 text-[#555]">Keep your blonde fresh and vibrant between appointments with a luxury gloss treatment.</p>
+                    <div class="mt-12 text-[#d4a843] font-semibold text-xl">From £65</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TRANSFORMATIONS / GALLERY -->
+    <section id="transformations" class="max-w-screen-2xl mx-auto px-8 lg:px-16 py-24">
+        <div class="flex justify-between items-end mb-12">
+            <div>
+                <div class="text-[#d4a843] text-sm tracking-[2px]">REAL RESULTS</div>
+                <h2 class="text-5xl font-medium">Before &amp; After</h2>
+            </div>
+            <a href="https://www.instagram.com/molokohair122" target="_blank" 
+               class="flex items-center gap-3 text-[#d4a843] hover:text-[#c4962e] font-medium">
+                <span>Follow more transformations</span>
+                <span class="text-2xl">→</span>
+            </a>
+        </div>
+        
+        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6">
+            <div class="aspect-video bg-gradient-to-br from-[#e8d9c2] to-[#d4a843] rounded-3xl flex items-center justify-center text-6xl shadow-inner">💛</div>
+            <div class="aspect-video bg-gradient-to-br from-[#f5d0d0] to-[#e8d9c2] rounded-3xl flex items-center justify-center text-6xl shadow-inner">🌟</div>
+            <div class="aspect-video bg-gradient-to-br from-[#d4a843] to-[#f8f4ed] rounded-3xl flex items-center justify-center text-6xl shadow-inner">✨</div>
+            <div class="aspect-video bg-gradient-to-br from-[#e8d9c2] to-[#f5d0d0] rounded-3xl flex items-center justify-center text-6xl shadow-inner">🪄</div>
+            <div class="aspect-video bg-gradient-to-br from-[#d4a843] to-[#e8d9c2] rounded-3xl flex items-center justify-center text-6xl shadow-inner">💫</div>
+            <div class="aspect-video bg-gradient-to-br from-[#f8f4ed] to-[#d4a843] rounded-3xl flex items-center justify-center text-6xl shadow-inner">🌼</div>
+        </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section id="reviews" class="bg-white py-24">
+        <div class="max-w-screen-2xl mx-auto px-8 lg:px-16">
+            <h2 class="text-center text-5xl font-medium mb-16">What our clients say</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-8 bg-[#f8f4ed] rounded-3xl">
+                    <p class="italic">"Ashley is the only person I trust with my hair. My blonde has never looked healthier or more expensive."</p>
+                    <div class="mt-8 font-medium">— Sarah Thompson</div>
+                </div>
+                <div class="p-8 bg-[#f8f4ed] rounded-3xl">
+                    <p class="italic">"Best colour correction I’ve ever had. From brassy to buttery in one session. My hair feels stronger too!"</p>
+                    <div class="mt-8 font-medium">— Emma Richards</div>
+                </div>
+                <div class="p-8 bg-[#f8f4ed] rounded-3xl">
+                    <p class="italic">"My money piece is perfect. Grows out seamlessly and everyone keeps asking who does my hair."</p>
+                    <div class="mt-8 font-medium">— Lauren Patel</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section id="book" class="bg-[#2c2c2c] text-white py-28">
+        <div class="max-w-screen-2xl mx-auto px-8 lg:px-16 text-center">
+            <h2 class="text-5xl font-medium text-white">Ready for your dream blonde?</h2>
+            <p class="mt-6 text-xl max-w-lg mx-auto text-gray-400">Book directly with Ashley. No platform fees. No middleman. Just beautiful, healthy hair.</p>
+            
+            <a href="#" class="mt-12 inline-block bg-[#d4a843] hover:bg-[#c4962e] text-[#2c2c2c] px-14 py-6 rounded-3xl text-2xl font-semibold transition-all">
+                Reserve Your Appointment Now
+            </a>
+            
+            <div class="mt-12 text-sm text-gray-400">
+                Phenix Salon Suites, Unit 6,1 • 1 Deansgate • Manchester M3 1AZ<br>
+                Follow the journey <a href="https://www.instagram.com/molokohair122" target="_blank" class="text-white underline">@molokohair122</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-[#2c2c2c] text-white/80 py-16">
+        <div class="max-w-screen-2xl mx-auto px-8 lg:px-16 grid md:grid-cols-12 gap-y-12">
+            <div class="md:col-span-5">
+                <p class="text-4xl font-medium text-white">Moloko <span class="text-[#d4a843]">Hair</span></p>
+                <p class="mt-4 max-w-xs">Premium damage-free blonde hair colour in Manchester’s city centre.</p>
+                <p class="mt-8 text-sm">Phenix Salon Suites, Unit 6,1<br>1 Deansgate, Manchester M3 1AZ</p>
+            </div>
+            
+            <div class="md:col-span-2">
+                <div class="uppercase text-xs tracking-widest mb-6">Quick links</div>
+                <a href="#about" class="block py-1 hover:text-white">About Ashley</a>
+                <a href="#services" class="block py-1 hover:text-white">Services</a>
+                <a href="#transformations" class="block py-1 hover:text-white">Transformations</a>
+            </div>
+            
+            <div class="md:col-span-2">
+                <div class="uppercase text-xs tracking-widest mb-6">Follow</div>
+                <a href="https://www.instagram.com/molokohair122" target="_blank" class="flex items-center gap-3 hover:text-white">
+                    <span class="text-3xl">📸</span>
+                    <div>
+                        <div class="font-medium">@molokohair122</div>
+                        <div class="text-sm">Instagram</div>
+                    </div>
+                </a>
+            </div>
+            
+            <div class="md:col-span-3 text-right">
+                <p class="text-xs text-white/40">This is a professional demo website created exclusively for Moloko Hair.</p>
+                <p class="text-xs mt-8 text-white/30">Made with precision for Ashley Longmore</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
